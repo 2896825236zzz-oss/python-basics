@@ -1,0 +1,14 @@
+# Python 运行产生的缓存
+__pycache__/
+*.pyc
+
+# 虚拟环境
+.venv/
+venv/
+
+# 环境变量文件（以后放 API key，绝不能提交）
+.env
+
+# 编辑器个人设置
+.vscode/
+.idea/
